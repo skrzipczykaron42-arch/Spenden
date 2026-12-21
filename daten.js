@@ -22,3 +22,14 @@ window.KONTAKT = {
   telefon: "+49 176 32564147",   // wird als WhatsApp-Link (ohne vorgeschriebene Nachricht) benutzt
   instagram: "aron_skr"
 };
+
+/* =====================================================================
+   TITELFOTO (optional)
+   Leer = die gezeichnete Kenia-Landschaft wird angezeigt.
+   Mit Foto: Bild in den Ordner "bilder" legen und hier eintragen,
+   z. B. "bilder/aron.jpg" (am besten Hochformat)
+   ===================================================================== */
+
+window.SEITE = {
+  titelfoto: ""
+};
