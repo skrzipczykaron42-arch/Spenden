@@ -700,9 +700,9 @@ footer .thanks span{color:var(--sun)}
 
   /* --- Kontakt --- */
   const links = [];
-  if (K.email) links.push(["E-Mail schreiben", "mailto:" + K.email]);
+  if (K.email) links.push([K.email, "mailto:" + K.email]);
   if (K.telefon) links.push(["WhatsApp", "https://wa.me/" + K.telefon.replace(/[^0-9]/g, "")]);
-  if (K.instagram) links.push(["@" + K.instagram.replace(/^@/, ""), "https://instagram.com/" + K.instagram.replace(/^@/, "")]);
+  if (K.instagram) links.push(["Instagram @" + K.instagram.replace(/^@/, ""), "https://instagram.com/" + K.instagram.replace(/^@/, "")]);
   links.forEach(([label, href]) => {
     const a = document.createElement("a");
     a.textContent = label; a.href = href;

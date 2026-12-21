@@ -18,7 +18,7 @@ window.SPENDENSTAND = {
    ===================================================================== */
 
 window.KONTAKT = {
-  email: "",      // z. B. "aron@beispiel.de"
-  telefon: "",    // z. B. "+49 170 1234567" (wird auch als WhatsApp-Link benutzt)
-  instagram: ""   // z. B. "aron.in.kenia" (ohne @)
+  email: "aronskrzipczyk@icloud.com",
+  telefon: "+49 176 32564147",   // wird als WhatsApp-Link (ohne vorgeschriebene Nachricht) benutzt
+  instagram: "aron_skr"
 };
