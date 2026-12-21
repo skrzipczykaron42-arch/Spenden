@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aron in Kenia · weltwärts 2027/28</title>
-<meta name="description" content="Ein Jahr Freiwilligendienst in Khayega, Westkenia, bei JeViVo – Community Empowerment & Sports. Hier siehst du, wie du mich unterstützen kannst.">
+<meta name="description" content="Ein Jahr Freiwilligendienst in Khayega, Westkenia, bei JeViVo (Jenga Village Volunteers). Hier siehst du, wie du mich unterstützen kannst.">
 <meta name="theme-color" content="#0e3b2c">
 <style>
 @font-face{font-family:Anton;src:url(fonts/anton.woff2) format("woff2");font-display:swap}
@@ -128,6 +128,28 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .words b{display:block;font:400 24px/1.1 var(--display);color:var(--leaf)}
 .words span{font-size:15px;color:var(--soft)}
 
+
+/* ---------- JeViVo ---------- */
+.jv{background:light-dark(#eef4ea,#12261c)}
+.jv-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(30px,5vw,70px);align-items:end}
+@media(max-width:900px){.jv-head{grid-template-columns:1fr}}
+.ink{background:var(--forest);color:#fff;margin-top:6px}
+.jv-stats{display:grid;gap:14px}
+.jv-stats div{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px;color:var(--soft)}
+.jv-stats b{font:400 44px/1 var(--display);color:var(--leaf);min-width:3.6ch}
+.jv-stats small{font-size:13px;color:var(--soft)}
+.progs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin:48px 0}
+.prog{background:var(--card);border-radius:20px;padding:22px 22px 24px;display:grid;grid-template-rows:auto auto 1fr;gap:10px}
+.prog svg{width:56px;height:56px}
+.prog h3{font-size:24px}
+.prog p{margin:0;color:var(--soft);font-size:16px}
+.mine{background:var(--forest);color:#e6efe8;border-radius:24px;padding:clamp(22px,3.5vw,40px)}
+.mine h3{color:#fff;font-size:clamp(28px,3.4vw,38px);margin-bottom:8px}
+.mine > p{color:#c7d8cc;margin-bottom:22px}
+.mine ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.mine li{border-top:3px solid var(--sun);padding-top:14px;color:#c7d8cc;font-size:16px}
+.mine li b{display:block;color:#fff;font-size:18px;margin-bottom:4px}
+
 /* ---------- Spenden ---------- */
 .donate{background:var(--earth);color:#fff3ec}
 .donate h2{color:#fff}
@@ -222,6 +244,7 @@ footer .thanks span{color:var(--sun)}
     <li><a href="#stand">Spendenstand</a></li>
     <li><a href="#ueber">Mein Jahr</a></li>
     <li><a href="#ort">Einsatzort</a></li>
+    <li><a href="#jevivo">JeViVo</a></li>
     <li><a href="#spenden">Spenden</a></li>
     <li><a href="#fragen">Fragen</a></li>
   </ul>
@@ -233,7 +256,7 @@ footer .thanks span{color:var(--sun)}
   <div class="intro band" style="padding-block-end:0">
     <div class="in">
       <h1>Zwölf Monate Kenia</h1>
-      <p class="sub">Ab August 2027 lebe und arbeite ich ein Jahr lang in <b>Khayega in Westkenia</b>, bei <b>JeViVo – Community Empowerment &amp; Sports</b>. Mit weltwärts, dem Freiwilligendienst des Bundes. Damit das klappt, suche ich Menschen, die mich unterstützen.</p>
+      <p class="sub">Ab August 2027 lebe und arbeite ich ein Jahr lang in <b>Khayega in Westkenia</b>, bei der Gemeindeorganisation <b>JeViVo</b>. Mit weltwärts, dem Freiwilligendienst des Bundes. Damit das klappt, suche ich Menschen, die mich unterstützen.</p>
       <div class="acts">
         <a class="btn sun" href="#spenden">Jetzt unterstützen</a>
         <a class="btn line" href="#ueber">Was ich dort mache</a>
@@ -302,29 +325,49 @@ footer .thanks span{color:var(--sun)}
       <path d="M770 402 C760 430 700 460 600 500 C520 530 470 548 420 560 H900 C880 530 850 500 840 470 C830 440 820 420 800 402Z" fill="url(#road)"/>
       <path d="M800 402 C820 420 830 440 840 470 C850 500 880 530 900 560 H870 C850 530 828 500 818 470 C808 440 800 420 790 402Z" fill="#d97a4b" opacity=".6"/>
 
-      <!-- Fußballplatz aus roter Erde -->
+      <!-- Hof aus roter Erde -->
       <path d="M1000 470 L1560 452 L1600 560 L940 560Z" fill="url(#pitch)"/>
-      <path d="M1030 474 L1530 458" stroke="#e9a37c" stroke-width="3" opacity=".7"/>
-      <!-- Tor -->
-      <g transform="translate(1340 388)">
-        <path d="M10 90 L-14 100 M150 86 L170 98" stroke="#d9d2c0" stroke-width="2"/>
-        <g stroke="#ffffff" stroke-width="1.2" opacity=".45">
-          <path d="M20 4v86M40 4v86M60 4v86M80 4v86M100 4v86M120 4v86M140 4v86"/>
-          <path d="M6 20h150M6 40h150M6 60h150M6 80h150"/>
-        </g>
-        <path d="M6 92V4h150v88" fill="none" stroke="#fffdf7" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M6 92V4" stroke="#d8d1bd" stroke-width="3"/>
+      <!-- Gemeindezentrum mit Wellblechdach (Licht von rechts) -->
+      <g transform="translate(1060 330)">
+        <ellipse cx="120" cy="140" rx="150" ry="10" fill="#6e2512" opacity=".45"/>
+        <rect x="0" y="50" width="240" height="90" fill="#e3b27a"/>
+        <rect x="0" y="50" width="70" height="90" fill="#c98f58"/>
+        <rect x="0" y="122" width="240" height="18" fill="#a5562f" opacity=".55"/>
+        <path d="M-14 56 L60 6 L254 6 L262 56Z" fill="#a9b4b8"/>
+        <path d="M-14 56 L60 6 L80 6 L10 56Z" fill="#7d898e"/>
+        <path d="M254 6 L262 56" stroke="#e6ecee" stroke-width="3"/>
+        <g stroke="#8d989c" stroke-width="2" opacity=".7"><path d="M100 8v46M130 8v46M160 8v46M190 8v46M220 8v46"/></g>
+        <rect x="104" y="78" width="38" height="62" rx="3" fill="#3b5d74"/>
+        <rect x="104" y="78" width="10" height="62" fill="#2c4759"/>
+        <rect x="168" y="78" width="44" height="30" rx="3" fill="#2c4759"/>
+        <path d="M168 93h44M190 78v30" stroke="#e3b27a" stroke-width="3"/>
+        <rect x="18" y="78" width="36" height="30" rx="3" fill="#24394a"/>
+        <!-- bunte Kinder-Wandmalerei -->
+        <circle cx="86" cy="116" r="7" fill="#f6c23e"/><circle cx="226" cy="124" r="6" fill="#bb0000"/><path d="M150 132l8-14 8 14z" fill="#2f7a4a"/>
       </g>
-      <ellipse cx="1418" cy="484" rx="90" ry="8" fill="#7a2c16" opacity=".5"/>
-      <!-- Ball -->
-      <g transform="translate(1190 500)">
-        <ellipse cx="6" cy="22" rx="24" ry="5" fill="#6e2512" opacity=".55"/>
-        <circle r="22" fill="#fffdf7"/>
-        <path d="M0-8l8 6-3 10h-10l-3-10z" fill="#15211a"/>
-        <path d="M-22 0a22 22 0 0 0 44 0" fill="#000" opacity=".08"/>
-        <path d="M-8-20l8 12M8-20L0-8M14 2l12-4M-14 2l-10-6M-5 8l-6 12M5 8l6 12" stroke="#15211a" stroke-width="2"/>
+      <!-- Wassertank am Brunnen -->
+      <g transform="translate(1320 380)">
+        <rect x="0" y="0" width="54" height="80" rx="10" fill="#2b5f8a"/>
+        <rect x="0" y="0" width="18" height="80" rx="8" fill="#204a6c"/>
+        <rect x="36" y="4" width="6" height="72" rx="3" fill="#5f93bd"/>
+        <path d="M0 22h54M0 46h54" stroke="#1d4363" stroke-width="2"/>
+        <rect x="-4" y="78" width="62" height="12" fill="#6d5a48"/>
       </g>
-
+      <!-- Gewächshaus -->
+      <g transform="translate(1410 386)">
+        <ellipse cx="85" cy="76" rx="100" ry="8" fill="#6e2512" opacity=".45"/>
+        <path d="M0 74 V40 C0 4 170 4 170 40 V74Z" fill="#eef6f0" opacity=".82"/>
+        <path d="M0 74 V40 C0 22 40 12 60 10 C30 18 20 30 20 74Z" fill="#cfe2d6" opacity=".9"/>
+        <path d="M40 74V16M85 74V10M130 74V16" stroke="#b9cfc1" stroke-width="3"/>
+        <g fill="#2f7a4a"><circle cx="58" cy="60" r="7"/><circle cx="74" cy="56" r="8"/><circle cx="104" cy="60" r="7"/><circle cx="120" cy="57" r="8"/><circle cx="146" cy="61" r="6"/></g>
+        <g fill="#c9302c"><circle cx="76" cy="60" r="3"/><circle cx="118" cy="61" r="3"/></g>
+      </g>
+      <!-- Baumschule: Setzlinge in Reihen -->
+      <g>
+        <defs><g id="sprout"><path d="M0 0v-16" stroke="#3e7a4d" stroke-width="3"/><ellipse cx="-6" cy="-16" rx="7" ry="4" fill="#5fae5f" transform="rotate(-25 -6 -16)"/><ellipse cx="6" cy="-19" rx="7" ry="4" fill="#7cc46e" transform="rotate(25 6 -19)"/><rect x="-6" y="-2" width="12" height="8" rx="2" fill="#2b2017"/></g></defs>
+        <use href="#sprout" x="1060" y="512"/><use href="#sprout" x="1100" y="510"/><use href="#sprout" x="1140" y="508"/><use href="#sprout" x="1180" y="506"/><use href="#sprout" x="1220" y="505"/>
+        <use href="#sprout" x="1040" y="542"/><use href="#sprout" x="1085" y="540"/><use href="#sprout" x="1130" y="538"/><use href="#sprout" x="1175" y="536"/><use href="#sprout" x="1220" y="534"/><use href="#sprout" x="1265" y="532"/>
+      </g>
       <!-- Ortsschild im Matatu-Stil -->
       <g transform="translate(470 330)">
         <rect x="58" y="70" width="10" height="120" fill="#3b2a1d"/>
@@ -381,7 +424,7 @@ footer .thanks span{color:var(--sun)}
     <div>
       <h2>Ein Jahr mitanpacken, zuhören und lernen</h2>
       <p class="lede" style="margin-top:22px"><b>weltwärts</b> ist der entwicklungspolitische Freiwilligendienst des Bundesministeriums für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ). Junge Menschen arbeiten ein Jahr lang in Projekten im Globalen Süden mit und bringen ihre Erfahrungen danach mit zurück.</p>
-      <p class="lede">Meine Einsatzstelle <b>JeViVo – Community Empowerment &amp; Sports</b> stärkt Menschen in der Gemeinde, vor allem durch Sport- und Gemeinschaftsangebote. Ich lebe dort mitten im Alltag, lerne Swahili und packe mit an, wo ich gebraucht werde. Entsendet werde ich von <b>worldwide volunteers</b>, der Arbeitsgemeinschaft Freiwilligendienste im BFP. Vor Ort betreuen mich die Partnerorganisation und ein persönlicher Mentor bzw. eine Mentorin. Dazu kommen 25 Seminartage vor, während und nach dem Jahr.</p>
+      <p class="lede">In Khayega arbeite ich bei der Gemeindeorganisation <b>JeViVo</b> mit. Ich lebe mitten im Alltag, lerne Swahili und packe mit an, wo ich gebraucht werde. Entsendet werde ich von <b>worldwide volunteers</b>, der Arbeitsgemeinschaft Freiwilligendienste im BFP. Vor Ort betreuen mich die Partnerorganisation und ein persönlicher Mentor bzw. eine Mentorin. Dazu kommen 25 Seminartage vor, während und nach dem Jahr.</p>
       <p style="margin:26px 0 8px;font-weight:700;color:#fff">Bund und Spenden finanzieren gemeinsam:</p>
       <ul class="pay">
         <li>Hin- und Rückflug</li><li>Unterkunft &amp; Verpflegung</li><li>Seminare</li><li>Versicherungen</li><li>Ärztliche Vorsorge</li><li>Begleitung vor Ort</li>
@@ -399,7 +442,7 @@ footer .thanks span{color:var(--sun)}
         <dl>
           <div><dt>Ausreise</dt><dd>01.08.2027</dd></div>
           <div><dt>Rückkehr</dt><dd>31.07.2028</dd></div>
-          <div class="wide"><dt>Einsatzstelle</dt><dd>JeViVo – Community Empowerment &amp; Sports</dd></div>
+          <div class="wide"><dt>Einsatzstelle</dt><dd>JeViVo – Jenga Village Volunteers</dd></div>
           <div><dt>Ort</dt><dd>Khayega (Shikumu)</dd></div>
           <div><dt>Entsendet von</dt><dd>worldwide volunteers</dd></div>
         </dl>
@@ -417,18 +460,20 @@ footer .thanks span{color:var(--sun)}
 <section class="band place" id="ort">
   <div class="in">
     <div class="map">
-      <svg viewBox="0 0 520 440" role="img" aria-label="Schema: Lage von Khayega im Westen Kenias, Nairobi in der Mitte, Viktoriasee im Westen">
+      <svg viewBox="0 0 520 440" role="img" aria-label="Schema: Lage von Khayega im Westen Kenias, nördlich von Kisumu am Viktoriasee, Nairobi weiter östlich">
         <rect width="520" height="440" rx="16" fill="var(--paper)"/>
         <!-- Viktoriasee (schematisch) -->
         <path d="M0 190 C40 170 80 190 92 220 C104 250 90 290 60 310 C40 322 14 318 0 312Z" fill="#9cc7d8"/>
-        <text x="10" y="300" font-size="13" font-weight="700" fill="#2c5e72" font-family="Figtree, sans-serif">Viktoriasee</text>
+        <text x="8" y="306" font-size="13" font-weight="700" fill="#2c5e72" font-family="Figtree, sans-serif">Viktoriasee</text>
         <!-- Route -->
         <path d="M150 196 C230 240 300 260 380 300" fill="none" stroke="var(--earth)" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
         <!-- Khayega -->
         <circle cx="150" cy="196" r="34" fill="var(--sun)" opacity=".35"/>
         <circle cx="150" cy="196" r="12" fill="var(--earth)" stroke="#fff" stroke-width="4"/>
-        <text x="150" y="150" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="30" fill="var(--ink)">KHAYEGA</text>
-        <text x="150" y="246" text-anchor="middle" font-size="14" font-weight="600" fill="var(--soft)" font-family="Figtree, sans-serif">Kakamega County</text>
+        <text x="150" y="126" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="30" fill="var(--ink)">KHAYEGA</text>
+        <text x="150" y="148" text-anchor="middle" font-size="14" font-weight="600" fill="var(--soft)" font-family="Figtree, sans-serif">Shikumu · Kakamega County</text>
+        <circle cx="98" cy="246" r="7" fill="var(--ink)"/>
+        <text x="112" y="268" font-family="Anton, Impact, sans-serif" font-size="20" fill="var(--ink)">KISUMU</text>
         <!-- Nairobi -->
         <circle cx="380" cy="300" r="9" fill="var(--ink)"/>
         <text x="380" y="336" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="24" fill="var(--ink)">NAIROBI</text>
@@ -443,13 +488,44 @@ footer .thanks span{color:var(--sun)}
     </div>
     <div>
       <h2>Khayega, im grünen Westen Kenias</h2>
-      <p class="lede" style="margin-top:22px">Khayega (Shikumu) liegt im Kakamega County, nicht weit vom Viktoriasee und knapp nördlich des Äquators. Die Gegend ist grün und hügelig, es gibt Teefelder und rote Erdstraßen. Das ist ein ganz anderes Kenia als das der Safari-Prospekte.</p>
+      <p class="lede" style="margin-top:22px">Das Dorf Shikumu bei Khayega liegt im Kakamega County, knapp nördlich des Äquators. Die nächste größere Stadt ist Kisumu am Viktoriasee. Die Gegend ist grün und hügelig, mit kleinen Farmen, Teefeldern und roten Erdstraßen. Wie die meisten Freiwilligen bei JeViVo wohne ich voraussichtlich bei einer Gastfamilie in der Nähe des Projekts.</p>
       <div class="words">
         <div><b>Jambo</b><span>Hallo</span></div>
         <div><b>Karibu</b><span>Willkommen</span></div>
         <div><b>Asante sana</b><span>Vielen Dank</span></div>
         <div><b>Pole pole</b><span>Immer mit der Ruhe</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= JEVIVO ================= -->
+<section class="band jv" id="jevivo">
+  <div class="in">
+    <div class="jv-head">
+      <div>
+        <h2>Meine Einsatzstelle: JeViVo</h2>
+        <p class="lede" style="margin-top:20px"><b>JeViVo</b> steht für <b>Jenga Village Volunteers</b>, und „jenga“ heißt auf Swahili „bauen“. 2018 haben Dominic Lidwaji und Jugendliche aus Shikumu das Gemeindeprojekt gestartet, um Armut zu bekämpfen. Heute ist JeViVo in Kenia und in der Schweiz eingetragen. Die Organisation kümmert sich vor allem um Waisen und benachteiligte Kinder, Frauen, Witwen, Menschen mit Behinderung und Jugendliche.</p>
+        <a class="btn ink" href="https://jevivo.org/" target="_blank" rel="noopener">Website von JeViVo ansehen ↗</a>
+      </div>
+      <div class="jv-stats">
+        <div><b>5.000+</b>Menschen in der Gemeinde erreicht</div>
+        <div><b>8.300+</b>Bäume gepflanzt</div>
+        <div><b>400+</b>Kinder unterstützt</div>
+        <small>Angaben von JeViVo auf jevivo.org</small>
+      </div>
+    </div>
+
+    <div class="progs" id="progs"></div>
+
+    <div class="mine">
+      <h3>Wo ich voraussichtlich mithelfe</h3>
+      <p>Freiwillige bei JeViVo arbeiten vor allem in drei Bereichen mit. Meine genauen Aufgaben werden vor Ort festgelegt.</p>
+      <ul>
+        <li><b>Kindertagesstätte</b>Lesen, Schreiben und Rechnen üben, Kunst, Musik und Bewegung, Hilfe bei Mahlzeiten und Besuche bei Kindern mit Behinderung</li>
+        <li><b>Agroforst &amp; Landwirtschaft</b>Bäume pflanzen, Saatbeete anlegen, nachhaltigen Anbau lernen und weitergeben</li>
+        <li><b>Gemeindegesundheit</b>Aufklärung zu Hygiene und Ernährung, Hausbesuche und Unterstützung bei Gesundheitsaktionen</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -634,12 +710,32 @@ footer .thanks span{color:var(--sun)}
     $("links").appendChild(a);
   });
 
+
+  /* --- JeViVo-Programme --- */
+  const ic = {
+    kita:'<circle cx="28" cy="28" r="28" fill="#f6c23e"/><circle cx="22" cy="22" r="6" fill="#15211a"/><circle cx="36" cy="26" r="5" fill="#b4462a"/><path d="M12 44c2-10 18-10 20 0M28 44c2-8 14-8 16 0" fill="#15211a"/>',
+    agro:'<circle cx="28" cy="28" r="28" fill="#2f7a4a"/><path d="M28 46V24" stroke="#fff" stroke-width="3"/><path d="M28 30c-10 0-14-6-14-12 8 0 14 4 14 12zM28 26c0-8 6-12 14-12 0 8-6 12-14 12z" fill="#bfe3a8"/>',
+    wasser:'<circle cx="28" cy="28" r="28" fill="#2b5f8a"/><path d="M28 12c8 10 12 16 12 22a12 12 0 0 1-24 0c0-6 4-12 12-22z" fill="#cde6f5"/>',
+    health:'<circle cx="28" cy="28" r="28" fill="#b4462a"/><path d="M23 14h10v9h9v10h-9v9H23v-9h-9V23h9z" fill="#fff"/>',
+    frauen:'<circle cx="28" cy="28" r="28" fill="#d99a3d"/><path d="M12 30h32l-4 14H16z" fill="#fff3e0"/><path d="M14 34h28M15 38h26M16 42h24M20 30l-2 14M28 30v14M36 30l2 14" stroke="#b97a26" stroke-width="1.5"/><path d="M18 30c0-10 20-10 20 0" fill="none" stroke="#fff3e0" stroke-width="3"/>'
+  };
+  const progs = [
+    ["kita","Kindertagesstätte","Ein sicherer Ort für rund 15 Kinder von 0 bis 3 Jahren aus benachteiligten Familien, auch für Kinder mit Behinderung. So können Eltern arbeiten und ältere Geschwister zur Schule gehen. Bisher gibt es zweimal pro Woche ein Mittagessen."],
+    ["agro","Agroforst & Modellfarm","Eine Baumschule mit einheimischen Bäumen, ein Gewächshaus für Tomaten und Grünkohl sowie Schulungen für Kleinbauern in Permakultur. Ein Teil der Ernte ergänzt die Mahlzeiten der Kita. Bienenstöcke für Honig sind geplant."],
+    ["wasser","Sauberes Wasser & Hygiene","Ein neu gebohrter Brunnen versorgt das Dorf mit sauberem Wasser statt mit Wasser aus einem verschmutzten Bach. Dazu kommen eine barrierefreie Toilettenanlage und ein Programm mit Menstruationstassen, damit Mädchen nicht mehr in der Schule fehlen."],
+    ["health","Gemeindegesundheit","Gemeinsam mit ehrenamtlichen Gesundheitshelfern behandelt JeViVo Sandflöhe, führt Entwurmungen durch, misst Blutdruck und Blutzucker und verteilt Moskitonetze. Eine Klinik im Dorf ist geplant."],
+    ["frauen","Frauen stärken","Frauen lernen traditionelles Korbflechten und machen daraus eine eigene Einkommensquelle. Das macht sie unabhängiger und gibt ihnen einen Ort, um sich gegenseitig zu unterstützen."]
+  ];
+  $("progs").innerHTML = progs.map(([k]) => `<article class="prog"><svg viewBox="0 0 56 56" aria-hidden="true">${ic[k]}</svg><h3></h3><p></p></article>`).join("");
+  [...$("progs").children].forEach((a, i) => { a.querySelector("h3").textContent = progs[i][1]; a.querySelector("p").textContent = progs[i][2]; });
+
   /* --- FAQ --- */
   const faq = [
     ["Kann ich meine Spende von der Steuer absetzen?", "In vielen Fällen ja. Die Spende geht an eine gemeinnützige Organisation, und du bekommst eine Spendenbescheinigung, wenn deine Anschrift im Verwendungszweck steht. Was genau für dich gilt, hängt von deiner persönlichen Steuersituation ab."],
     ["Wann bekomme ich die Spendenbescheinigung?", "In der Regel im Januar oder Februar des Jahres nach deiner Spende, per Post an die Anschrift aus dem Verwendungszweck."],
     ["Ich bin mit Aron verwandt. Was muss ich beachten?", "Bitte schreib auf keinen Fall meinen Namen in den Verwendungszweck. Nur dann darfst du als Familienmitglied eine Spendenbescheinigung bekommen. Es reicht „Spende Freiwilligendienst“ und deine Anschrift."],
     ["Geht das Geld an Aron persönlich?", "Nein. Die Spende geht an die AG Freiwilligendienste (worldwide volunteers). Zusammen mit der staatlichen Förderung durch weltwärts finanziert sie den ganzen Freiwilligendienst: Flug, Unterkunft, Verpflegung, Seminare, Versicherungen und die Begleitung vor Ort."],
+    ["Geht meine Spende direkt an JeViVo?", "Nein. Deine Spende finanziert meinen Freiwilligendienst über worldwide volunteers. Wer zusätzlich die Projekte von JeViVo direkt unterstützen möchte, findet dazu Infos auf jevivo.org."],
     ["Kann ich auch monatlich spenden?", "Sehr gerne! Richte einfach einen Dauerauftrag mit demselben Verwendungszweck ein. Viele kleine, regelmäßige Beträge machen einen großen Unterschied."],
     ["Erfahre ich, wie es in Kenia läuft?", "Ja! Ich halte meinen Unterstützerkreis während des Jahres mit Berichten und Fotos auf dem Laufenden. Schreib mir einfach, wenn du dabei sein möchtest."]
   ];
