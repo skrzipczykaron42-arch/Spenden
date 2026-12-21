@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arons Freiwilligendienst in Kenia · 2027/28</title>
+<meta name="description" content="Ich gehe für ein Jahr mit weltwärts nach Kenia und arbeite bei JeViVo – Community Empowerment &amp; Sports in Khayega. Hier erfährst du, wie du mich unterstützen kannst.">
+<style>
+  :root{
+    --ink:#1c1712;
+    --ink-soft:#5a4f44;
+    --sand:#f7f1e6;
+    --sand-2:#efe5d3;
+    --paper:#fffdf8;
+    --red:#b8312f;
+    --green:#1f6b45;
+    --green-soft:#e3efe6;
+    --ochre:#d08a2c;
+    --line:#e2d6c2;
+    --radius:18px;
+    --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--sand);line-height:1.6;font-size:17px}
+  a{color:var(--green)}
+  img{max-width:100%}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+  /* Kenia-Band: Schwarz, Rot, Grün mit weißen Trennlinien */
+  .flagband{height:14px;background:linear-gradient(to bottom,#111 0 30%,#fff 30% 35%,var(--red) 35% 65%,#fff 65% 70%,var(--green) 70% 100%)}
+
+  /* Navigation */
+  nav{position:sticky;top:0;z-index:10;background:rgba(247,241,230,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:58px}
+  nav .brand{font-family:var(--serif);font-weight:700;font-size:1.1rem;text-decoration:none;color:var(--ink)}
+  nav ul{list-style:none;display:flex;gap:20px;margin:0;padding:0}
+  nav ul a{text-decoration:none;color:var(--ink-soft);font-size:.95rem}
+  nav ul a:hover{color:var(--ink)}
+  nav .cta{background:var(--red);color:#fff;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.92rem;white-space:nowrap}
+  @media (max-width:760px){nav ul{display:none}}
+
+  /* Hero */
+  header.hero{position:relative;overflow:hidden;background:
+      radial-gradient(1200px 500px at 85% -10%, rgba(208,138,44,.28), transparent 60%),
+      radial-gradient(800px 400px at -10% 110%, rgba(31,107,69,.18), transparent 60%),
+      var(--sand)}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:84px}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:56px;gap:36px}}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--green);font-weight:700}
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--green)}
+  h1{font-family:var(--serif);font-size:clamp(2.3rem,5.4vw,3.9rem);line-height:1.05;margin:14px 0 18px;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:var(--red)}
+  .lead{font-size:1.15rem;color:var(--ink-soft);max-width:36em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:inherit}
+  .btn-primary{background:var(--red);color:#fff}
+  .btn-primary:hover{background:#9f2826}
+  .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+  .btn-ghost:hover{background:var(--ink);color:var(--sand)}
+
+  .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding:0;list-style:none}
+  .facts li{font-size:.95rem;color:var(--ink-soft)}
+  .facts strong{display:block;color:var(--ink);font-size:1.05rem}
+
+  /* Hero-Karte */
+  .sun-card{position:relative;background:var(--paper);border-radius:28px;padding:30px;box-shadow:0 30px 60px -30px rgba(60,40,10,.35);border:1px solid var(--line)}
+  .sun-card svg{display:block;width:100%;height:auto;border-radius:18px}
+  .sun-card .caption{margin-top:16px;display:flex;flex-direction:column;gap:2px}
+  .sun-card .caption b{font-family:var(--serif);font-size:1.25rem}
+  .sun-card .caption span{color:var(--ink-soft);font-size:.9rem}
+  .stamp{position:absolute;top:-18px;right:-14px;background:var(--green);color:#fff;font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 14px;border-radius:12px;transform:rotate(6deg);box-shadow:0 10px 20px -10px rgba(0,0,0,.4)}
+
+  /* Muster-Trenner (Perlen-/Kanga-Optik) */
+  .pattern{height:22px;background:
+    repeating-linear-gradient(90deg,var(--red) 0 22px,var(--ink) 22px 30px,var(--ochre) 30px 52px,#fff 52px 58px,var(--green) 58px 80px,#fff 80px 86px)}
+
+  section{padding:84px 0}
+  section.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h2{font-family:var(--serif);font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.15;margin:10px 0 16px}
+  h3{font-family:var(--serif);font-size:1.3rem;margin:0 0 8px}
+  .section-intro{color:var(--ink-soft);max-width:44em;font-size:1.08rem}
+
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media (max-width:860px){.grid-2,.grid-3{grid-template-columns:1fr}}
+
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  section.alt .card{background:var(--sand)}
+  .card .icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;font-size:1.4rem}
+  .i-red{background:#f6dcd9}.i-green{background:var(--green-soft)}.i-ochre{background:#f6e6cc}
+  .card p{margin:0;color:var(--ink-soft)}
+
+  .quote{font-family:var(--serif);font-size:1.35rem;line-height:1.5;border-left:4px solid var(--ochre);padding:4px 0 4px 22px;margin:28px 0 0;color:var(--ink)}
+
+  /* Ort */
+  .place{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
+  @media (max-width:860px){.place{grid-template-columns:1fr}}
+  .route{background:var(--ink);color:var(--sand);border-radius:24px;padding:30px}
+  .route ol{list-style:none;margin:0;padding:0;position:relative}
+  .route ol::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:2px;background:repeating-linear-gradient(to bottom,var(--ochre) 0 6px,transparent 6px 12px)}
+  .route li{position:relative;padding:0 0 22px 40px}
+  .route li:last-child{padding-bottom:0}
+  .route li::before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--ink);border:3px solid var(--ochre)}
+  .route li.here::before{background:var(--red);border-color:#fff}
+  .route b{display:block;font-size:1.05rem}
+  .route span{color:#cfc3b2;font-size:.92rem}
+  .kv{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:22px 0 0}
+  .kv dt{color:var(--ink-soft);font-size:.92rem}
+  .kv dd{margin:0;font-weight:600}
+  .sw{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .sw span{background:var(--sand-2);border-radius:999px;padding:6px 14px;font-size:.9rem}
+  .sw i{font-style:normal;color:var(--ink-soft)}
+
+  /* Spenden */
+  .goal{display:flex;flex-wrap:wrap;align-items:center;gap:28px;background:var(--green);color:#fff;border-radius:24px;padding:30px 34px;margin:34px 0}
+  .goal .num{font-family:var(--serif);font-size:3rem;line-height:1;font-weight:700}
+  .goal p{margin:0;max-width:40em;color:#dcebe1}
+
+  .bank{background:var(--paper);border:2px solid var(--ink);border-radius:22px;padding:8px 26px;box-shadow:8px 8px 0 var(--ochre)}
+  .bank-row{display:grid;grid-template-columns:150px 1fr auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px dashed var(--line)}
+  .bank-row:last-child{border-bottom:none}
+  .bank-row .label{color:var(--ink-soft);font-size:.9rem}
+  .bank-row .value{font-weight:700;font-size:1.08rem;word-break:break-word}
+  .bank-row .value.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.02em}
+  .copy{border:1px solid var(--line);background:var(--sand);border-radius:10px;padding:7px 12px;font:600 .85rem var(--sans);cursor:pointer;color:var(--ink)}
+  .copy:hover{border-color:var(--ink)}
+  .copy.ok{background:var(--green);color:#fff;border-color:var(--green)}
+  @media (max-width:600px){.bank-row{grid-template-columns:1fr auto}.bank-row .label{grid-column:1/-1}}
+
+  .warn{margin-top:30px;background:#fbe9e7;border:1px solid #efc2bd;border-left:6px solid var(--red);border-radius:16px;padding:22px 24px}
+  .warn h3{color:var(--red);font-family:var(--sans);font-size:1.08rem;margin-bottom:6px}
+  .warn p{margin:6px 0 0}
+  .example{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+  @media (max-width:600px){.example{grid-template-columns:1fr}}
+  .ex{background:#fff;border-radius:12px;padding:14px 16px;font-size:.95rem;border:1px solid var(--line)}
+  .ex b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+  .ex.good b{color:var(--green)} .ex.bad b{color:var(--red)}
+  .ex code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem}
+
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:16px}
+  .steps li{counter-increment:s;position:relative;padding:18px 20px 18px 70px;background:var(--paper);border:1px solid var(--line);border-radius:16px}
+  .steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:36px;height:36px;border-radius:50%;background:var(--ochre);color:#fff;font-weight:800;display:grid;place-items:center}
+  .steps b{display:block}
+  .steps span{color:var(--ink-soft);font-size:.96rem}
+
+  /* FAQ */
+  details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:0 22px;margin-bottom:12px}
+  section.alt details{background:var(--sand)}
+  summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--ochre)}
+  details[open] summary::after{content:"–"}
+  details p{margin:0 0 18px;color:var(--ink-soft)}
+
+  /* Charity-Run */
+  .run{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:linear-gradient(120deg,#fff6e6,#fdeee0);border:1px solid #efd9b8;border-radius:24px;padding:30px}
+  @media (max-width:700px){.run{grid-template-columns:1fr}}
+  .run .date{background:var(--ink);color:var(--sand);border-radius:18px;padding:18px 22px;text-align:center;min-width:130px}
+  .run .date b{display:block;font-family:var(--serif);font-size:2.6rem;line-height:1}
+  .run .date span{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
+  .calc{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;font-size:.95rem}
+  .calc input{width:84px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);font:inherit;background:#fff}
+  .calc output{font-weight:800;color:var(--green)}
+
+  /* Kontakt / Footer */
+  .contact .card a{font-weight:600}
+  footer{background:var(--ink);color:#cfc3b2;padding:44px 0 34px;font-size:.92rem}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+  footer b{color:var(--sand)}
+  footer a{color:var(--sand)}
+  .asante{font-family:var(--serif);font-size:2rem;color:var(--sand);margin:0 0 4px}
+
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;transition:transform .25s ease,opacity .25s;opacity:0;visibility:hidden;z-index:20}
+  .toast.show{transform:translateX(-50%) translateY(0);opacity:1;visibility:visible}
+
+  @media print{nav,.copy,.hero-actions,.toast{display:none!important} section{padding:28px 0} body{background:#fff}}
+</style>
+</head>
+<body>
+
+<div class="flagband" aria-hidden="true"></div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Aron in Kenia</a>
+    <ul>
+      <li><a href="#ueber">Worum es geht</a></li>
+      <li><a href="#einsatzort">Einsatzort</a></li>
+      <li><a href="#spenden">Spenden</a></li>
+      <li><a href="#bescheinigung">Spendenbescheinigung</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a class="cta" href="#spenden">Unterstützen</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">weltwärts-Freiwilligendienst 2027/28</span>
+      <h1>Ein Jahr in <em>Kenia</em>, und du kannst dabei sein.</h1>
+      <p class="lead">Jambo! Ich bin Aron und gehe im August 2027 für zwölf Monate nach Westkenia. Dort arbeite ich bei <b>JeViVo – Community Empowerment &amp; Sports</b> in Khayega mit. Damit das klappt, brauche ich deine Unterstützung.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#spenden">So kannst du spenden →</a>
+        <a class="btn btn-ghost" href="#ueber">Mehr erfahren</a>
+      </div>
+      <ul class="facts">
+        <li><strong>Kenia</strong>Khayega (Shikumu)</li>
+        <li><strong>12 Monate</strong>Aug. 2027 – Juli 2028</li>
+        <li><strong>weltwärts</strong>über worldwide volunteers</li>
+      </ul>
+    </div>
+
+    <div class="sun-card">
+      <div class="stamp">Ausreise 08/2027</div>
+      <svg viewBox="0 0 400 300" role="img" aria-label="Illustration: Sonnenuntergang über einer kenianischen Landschaft mit Akazie">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f4b45a"/>
+            <stop offset=".55" stop-color="#e5793f"/>
+            <stop offset="1" stop-color="#b8312f"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="300" fill="url(#sky)"/>
+        <circle cx="250" cy="170" r="70" fill="#fbd98a" opacity=".95"/>
+        <path d="M0 210 C 70 180, 130 200, 200 188 S 330 170, 400 190 V300 H0Z" fill="#7a2a1e" opacity=".55"/>
+        <path d="M0 236 C 90 214, 170 238, 260 222 S 360 214, 400 224 V300 H0Z" fill="#3c1d12"/>
+        <!-- Akazie -->
+        <g fill="#1c1712">
+          <rect x="96" y="150" width="7" height="80" rx="2"/>
+          <path d="M99 175 L70 140 L75 138 L101 168Z"/>
+          <path d="M100 170 L132 132 L136 135 L104 174Z"/>
+          <ellipse cx="72" cy="132" rx="46" ry="11"/>
+          <ellipse cx="128" cy="124" rx="52" ry="12"/>
+          <ellipse cx="100" cy="116" rx="40" ry="9"/>
+        </g>
+        <!-- Fußball, Sport-Anspielung -->
+        <g transform="translate(318 250)">
+          <circle r="16" fill="#fffdf8" stroke="#1c1712" stroke-width="2"/>
+          <path d="M0 -7 L7 -2 L4 6 L-4 6 L-7 -2Z" fill="#1c1712"/>
+        </g>
+        <g stroke="#1c1712" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".8">
+          <path d="M300 80 q6 -6 12 0 q6 -6 12 0"/>
+          <path d="M330 100 q5 -5 10 0 q5 -5 10 0"/>
+        </g>
+      </svg>
+      <div class="caption"><b>Karibu Kenya!</b><span>„Willkommen in Kenia“ auf Swahili</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="pattern" aria-hidden="true"></div>
+
+<section id="ueber">
+  <div class="wrap">
+    <span class="eyebrow">Worum es geht</span>
+    <h2>Mein Jahr mit weltwärts</h2>
+    <p class="section-intro">
+      <b>weltwärts</b> ist der entwicklungspolitische Freiwilligendienst des Bundesministeriums für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ).
+      Junge Menschen arbeiten dabei ein Jahr lang in Projekten im Globalen Süden mit, lernen voneinander und bringen ihre Erfahrungen danach mit nach Hause.
+      Ich werde von <b>worldwide volunteers</b> entsandt, der Arbeitsgemeinschaft Freiwilligendienste im BFP mit Sitz in Stockach.
+    </p>
+
+    <div class="grid-3" style="margin-top:36px">
+      <div class="card">
+        <div class="icon i-green">⚽</div>
+        <h3>Sport &amp; Gemeinschaft</h3>
+        <p>Meine Einsatzstelle JeViVo setzt auf <i>Community Empowerment &amp; Sports</i>: Sie stärkt Menschen vor Ort, vor allem durch Sport- und Gemeinschaftsangebote.</p>
+      </div>
+      <div class="card">
+        <div class="icon i-ochre">🤝</div>
+        <h3>Lernen &amp; Austausch</h3>
+        <p>Ich lebe ein Jahr lang mitten im Alltag in Kenia, lerne Swahili und erlebe die Kultur. Und ich bringe neue Perspektiven mit zurück nach Deutschland.</p>
+      </div>
+      <div class="card">
+        <div class="icon i-red">🎓</div>
+        <h3>Gut begleitet</h3>
+        <p>Vor, während und nach dem Jahr gibt es insgesamt 25 Seminartage. Vor Ort betreuen mich die Partnerorganisation und ein persönlicher Mentor bzw. eine Mentorin.</p>
+      </div>
+    </div>
+
+    <p class="quote">„Ich möchte ein Jahr lang nicht nur zuschauen, sondern mitanpacken, zuhören und von den Menschen in Khayega lernen. Dafür brauche ich ein Team in Deutschland, das hinter mir steht.“</p>
+  </div>
+</section>
+
+<section class="alt" id="einsatzort">
+  <div class="wrap">
+    <div class="place">
+      <div>
+        <span class="eyebrow">Einsatzort</span>
+        <h2>Khayega, im Westen Kenias</h2>
+        <p class="section-intro">Mein Einsatzort ist <b>Khayega (Shikumu)</b> im Westen Kenias. Die Region ist grün und hügelig und liegt nicht weit vom Kakamega-Regenwald entfernt. Dort arbeite ich bei der Organisation <b>JeViVo – Community Empowerment &amp; Sports</b>.</p>
+        <dl class="kv">
+          <dt>Land</dt><dd>Kenia, Ostafrika</dd>
+          <dt>Ort</dt><dd>Khayega (Shikumu)</dd>
+          <dt>Einsatzstelle</dt><dd>JeViVo – Community Empowerment &amp; Sports</dd>
+          <dt>Zeitraum</dt><dd>01.08.2027 – 31.07.2028</dd>
+          <dt>Programm</dt><dd>weltwärts (BMZ)</dd>
+          <dt>Entsendeorganisation</dt><dd>worldwide volunteers, Stockach</dd>
+        </dl>
+        <div class="sw" aria-label="Ein paar Worte Swahili">
+          <span>Jambo <i>· Hallo</i></span>
+          <span>Karibu <i>· Willkommen</i></span>
+          <span>Asante sana <i>· Vielen Dank</i></span>
+          <span>Pole pole <i>· Immer mit der Ruhe</i></span>
+        </div>
+      </div>
+
+      <div class="route" aria-label="Mein Weg nach Khayega">
+        <ol>
+          <li><b>Deutschland</b><span>Vorbereitungsseminare, unter anderem in Kassel</span></li>
+          <li><b>Nairobi</b><span>Ankunft in Kenias Hauptstadt</span></li>
+          <li><b>Westkenia</b><span>Grüne Hochebene nahe dem Viktoriasee</span></li>
+          <li class="here"><b>Khayega (Shikumu)</b><span>Mein Zuhause für 12 Monate, bei JeViVo</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="spenden">
+  <div class="wrap">
+    <span class="eyebrow">Unterstützen</span>
+    <h2>Warum ich um Spenden bitte</h2>
+    <p class="section-intro">
+      Der Freiwilligendienst wird größtenteils mit öffentlichen Mitteln der Bundesregierung gefördert. Davon werden Flug, Unterkunft, Verpflegung, Seminare, Versicherungen und die Begleitung durch die Organisation bezahlt.
+      Einen Teil der Kosten tragen aber Freiwillige wie ich gemeinsam mit einem <b>Unterstützerkreis</b> aus Familie, Freunden und Bekannten. Jede Spende hilft dabei, egal ob einmalig oder monatlich, klein oder groß.
+    </p>
+
+    <div class="goal">
+      <div class="num">4.500&nbsp;€</div>
+      <p><b style="color:#fff">Mein Spendenziel</b><br>So viel bringen Freiwillige für einen zwölfmonatigen weltwärts-Dienst mindestens an Spenden auf. Das Geld geht direkt an die gemeinnützige Trägerorganisation, nicht auf mein privates Konto.</p>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <h3 style="margin-bottom:16px">So einfach geht's</h3>
+        <ol class="steps">
+          <li><b>Überweisung vorbereiten</b><span>Nutze das Spendenkonto rechts (mit den Kopier-Buttons geht es schneller).</span></li>
+          <li><b>Verwendungszweck richtig angeben</b><span>„Spende Freiwilligendienst“ und dazu <u>deine</u> Anschrift. Weitere Angaben sind nicht nötig.</span></li>
+          <li><b>Spendenbescheinigung erhalten</b><span>Sie kommt in der Regel im Januar oder Februar des folgenden Jahres per Post.</span></li>
+          <li><b>Kurz Bescheid geben</b><span>Schreib mir gerne, dass du gespendet hast. Dann kann ich mich persönlich bedanken!</span></li>
+        </ol>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:16px">Spendenkonto</h3>
+        <div class="bank">
+          <div class="bank-row"><span class="label">Empfänger</span><span class="value">AG Freiwilligendienste</span><button class="copy" data-copy="AG Freiwilligendienste">Kopieren</button></div>
+          <div class="bank-row"><span class="label">IBAN</span><span class="value mono">DE62 5009 2100 0001 5916 22</span><button class="copy" data-copy="DE62500921000001591622">Kopieren</button></div>
+          <div class="bank-row"><span class="label">BIC</span><span class="value mono">GENODE51BH2</span><button class="copy" data-copy="GENODE51BH2">Kopieren</button></div>
+          <div class="bank-row"><span class="label">Bank</span><span class="value">Freikirchenbank Bad Homburg</span><span></span></div>
+          <div class="bank-row"><span class="label">Verwendungszweck</span><span class="value">Spende Freiwilligendienst<br><small style="font-weight:500;color:var(--ink-soft)">+ deine Anschrift (Name, Straße, PLZ, Ort)</small></span><button class="copy" data-copy="Spende Freiwilligendienst">Kopieren</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="warn" id="bescheinigung">
+      <h3>⚠️ Wichtig für die Spendenbescheinigung: meinen Namen <u>nicht</u> in den Verwendungszweck schreiben!</h3>
+      <p>Eine Spende ist nur dann steuerlich als gemeinnützig anerkannt, wenn sie der Allgemeinheit zugutekommt und nicht einer bestimmten Person (§ 52 Abs. 1 Abgabenordnung). Steht mein Name im Verwendungszweck, kann zum Beispiel für <b>Eltern, Großeltern, Geschwister und andere Verwandte keine Spendenbescheinigung</b> ausgestellt werden. Schreib deshalb einfach nur „Spende Freiwilligendienst“ und deine Anschrift.</p>
+      <div class="example">
+        <div class="ex good"><b>✓ So ist es richtig</b><code>Spende Freiwilligendienst, Erika Muster, Musterstr. 1, 12345 Musterstadt</code></div>
+        <div class="ex bad"><b>✗ So bitte nicht</b><code>Spende für Aron Kenia</code></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Mitmachen</span>
+    <h2>Charity-Run am 11. Juli 2027</h2>
+    <div class="run">
+      <div class="date"><b>11</b><span>Juli 2027</span></div>
+      <div>
+        <p style="margin-top:0">Beim Vorbereitungsseminar laufe ich bei einem <b>Spendenlauf</b> mit: 30 Minuten lang auf einer Runde von 220 Metern. Du kannst mich pro Runde oder mit einem festen Betrag sponsern. Nach dem Lauf bekommst du von worldwide volunteers eine E-Mail mit der Summe und den Überweisungsdaten.</p>
+        <div class="calc">
+          <label for="perLap">Pro Runde</label>
+          <input id="perLap" type="number" min="0" step="0.5" value="1"> €
+          <span>× ca.</span>
+          <input id="laps" type="number" min="0" step="1" value="20" aria-label="Anzahl Runden"> Runden
+          <span>= </span><output id="runTotal">20,00 €</output>
+        </div>
+        <p style="margin:14px 0 0;color:var(--ink-soft);font-size:.95rem">Lust mitzumachen? <a href="#kontakt">Schreib mir</a>, mit welchem Betrag pro Runde du dabei bist.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow">Häufige Fragen</span>
+    <h2>Gut zu wissen</h2>
+    <div style="margin-top:26px">
+      <details>
+        <summary>Kann ich meine Spende von der Steuer absetzen?</summary>
+        <p>Ja, in vielen Fällen schon. Spenden an die gemeinnützige Trägerorganisation können steuerlich absetzbar sein. Dafür bekommst du eine Spendenbescheinigung, wenn du deine Anschrift im Verwendungszweck angibst. Was genau für dich gilt, hängt von deiner persönlichen Steuersituation ab.</p>
+      </details>
+      <details>
+        <summary>Wann bekomme ich die Spendenbescheinigung?</summary>
+        <p>In der Regel im Januar oder Februar des Jahres nach deiner Spende. Wichtig ist nur, dass deine vollständige Anschrift im Verwendungszweck steht.</p>
+      </details>
+      <details>
+        <summary>Ich bin mit Aron verwandt. Muss ich etwas beachten?</summary>
+        <p>Ja! Bitte schreib auf keinen Fall meinen Namen in den Verwendungszweck. Nur dann darfst du als Familienmitglied eine Spendenbescheinigung bekommen. Der Verwendungszweck lautet einfach: „Spende Freiwilligendienst“ und deine Anschrift.</p>
+      </details>
+      <details>
+        <summary>Geht das Geld an Aron persönlich?</summary>
+        <p>Nein. Die Spende geht an die gemeinnützige AG Freiwilligendienste (worldwide volunteers). Sie finanziert damit, zusammen mit der staatlichen Förderung durch weltwärts, den gesamten Freiwilligendienst: Flug, Unterkunft, Verpflegung, Seminare, Versicherungen und die Betreuung vor Ort.</p>
+      </details>
+      <details>
+        <summary>Kann ich auch monatlich spenden?</summary>
+        <p>Sehr gerne! Du kannst einen Dauerauftrag mit einem kleinen monatlichen Betrag einrichten. Gerade viele kleine, regelmäßige Spenden machen einen großen Unterschied.</p>
+      </details>
+      <details>
+        <summary>Erfahre ich, wie es Aron in Kenia geht?</summary>
+        <p>Ja! Ich halte meinen Unterstützerkreis während des Jahres mit Berichten und Fotos auf dem Laufenden. Wenn du dabei sein möchtest, gib mir einfach Bescheid.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="alt contact" id="kontakt">
+  <div class="wrap">
+    <span class="eyebrow">Kontakt</span>
+    <h2>Fragen? Melde dich!</h2>
+    <div class="grid-2" style="margin-top:26px">
+      <div class="card">
+        <div class="icon i-red">✉️</div>
+        <h3>Ich, Aron</h3>
+        <p id="aron-contact">Bei Fragen zu meinem Jahr in Kenia, zum Charity-Run oder wenn du Berichte bekommen möchtest, sprich mich einfach direkt an.</p>
+      </div>
+      <div class="card">
+        <div class="icon i-green">🌍</div>
+        <h3>worldwide volunteers</h3>
+        <p>Arbeitsgemeinschaft Freiwilligendienste im BFP<br>
+          Färbergasse 5 · 78333 Stockach<br>
+          Telefon: <a href="tel:+4977716302407">07771 / 630 24 07</a><br>
+          E-Mail: <a href="mailto:info@ww-volunteers.de">info@ww-volunteers.de</a><br>
+          Web: <a href="https://www.ww-volunteers.de" target="_blank" rel="noopener">www.ww-volunteers.de</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pattern" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="asante">Asante sana!</p>
+      <p style="margin:0">Danke, dass du mich auf meinem Weg nach Kenia begleitest.</p>
+    </div>
+    <div>
+      <b>Aron · weltwärts 2027/28</b><br>
+      Entsendet durch worldwide volunteers<br>
+      Gefördert im Rahmen von weltwärts (BMZ)
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Kopiert!</div>
+
+<script>
+  /* ====== Eigene Kontaktdaten hier eintragen (leer lassen = wird nicht angezeigt) ====== */
+  const KONTAKT = {
+    email: "",      // z. B. "aron@example.de"
+    telefon: "",    // z. B. "+49 170 1234567" (wird auch als WhatsApp-Link genutzt)
+    instagram: ""   // z. B. "aron.in.kenia" (ohne @)
+  };
+
+  (function renderContact(){
+    const el = document.getElementById('aron-contact');
+    const parts = [];
+    if (KONTAKT.email) parts.push(`E-Mail: <a href="mailto:${KONTAKT.email}">${KONTAKT.email}</a>`);
+    if (KONTAKT.telefon) {
+      const digits = KONTAKT.telefon.replace(/[^0-9]/g,'');
+      parts.push(`Telefon / WhatsApp: <a href="https://wa.me/${digits}">${KONTAKT.telefon}</a>`);
+    }
+    if (KONTAKT.instagram) parts.push(`Instagram: <a href="https://instagram.com/${KONTAKT.instagram}" target="_blank" rel="noopener">@${KONTAKT.instagram}</a>`);
+    if (parts.length) el.insertAdjacentHTML('beforeend', '<br><br>' + parts.join('<br>'));
+  })();
+
+  // Kopier-Buttons
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  document.querySelectorAll('.copy').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copy;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); ta.remove();
+      }
+      btn.classList.add('ok'); btn.textContent = '✓';
+      toast.textContent = 'Kopiert: ' + text;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
+      setTimeout(() => { btn.classList.remove('ok'); btn.textContent = 'Kopieren'; }, 1800);
+    });
+  });
+
+  // Charity-Run-Rechner
+  const perLap = document.getElementById('perLap');
+  const laps = document.getElementById('laps');
+  const out = document.getElementById('runTotal');
+  function calc(){
+    const v = (parseFloat(perLap.value)||0) * (parseInt(laps.value)||0);
+    out.textContent = v.toLocaleString('de-DE',{style:'currency',currency:'EUR'});
+  }
+  perLap.addEventListener('input', calc); laps.addEventListener('input', calc); calc();
+</script>
+</body>
+</html>
