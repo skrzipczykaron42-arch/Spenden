@@ -604,13 +604,13 @@
   const projs = [
     ["kita.jpg", "Kindertagesstätte", "Ein sicherer Ort für rund 15 Kinder von 0 bis 3 Jahren, auch für Kinder mit Behinderung. So können Eltern arbeiten und Geschwister zur Schule gehen.", "#b5311e", true],
     ["baum-pflanzen.jpg", "Agroforst & Modellfarm", "Baumschule, Gewächshaus für Tomaten und Grünkohl und Schulungen in Permakultur für Kleinbauern.", "#2f7a46", true],
-    ["gesundheit.jpg", "Gemeindegesundheit", "Mit Gesundheitshelfern: Behandlung von Sandflöhen, Entwurmung, Blutdruckmessung, Moskitonetze.", "#c98a2b", true],
+    ["dorf.jpg", "Gemeindegesundheit", "Mit Gesundheitshelfern: Behandlung von Sandflöhen, Entwurmung, Blutdruckmessung, Moskitonetze.", "#c98a2b", true],
     ["toiletten.jpg", "Sauberes Wasser", "Ein Brunnen, eine barrierefreie Toilettenanlage und Hygieneaufklärung, damit Mädchen nicht in der Schule fehlen.", "#1b1712", false],
     ["korbflechten.jpg", "Frauen stärken", "Frauen lernen traditionelles Korbflechten und machen daraus eine eigene Einkommensquelle.", "#e8742a", false]
   ];
   projs.forEach(([img, t, d, c, vol]) => {
     const a = document.createElement("article"); a.className = "proj"; a.style.setProperty("--c", c);
-    const i = document.createElement("img"); i.src = "bilder/jevivo/" + img; i.alt = t + " bei JeViVo"; i.loading = "lazy";
+    const i = document.createElement("img"); i.src = "bilder/jevivo/" + img; i.alt = img === "dorf.jpg" ? "Blick von oben auf Häuser und Menschen in der Gemeinde" : t + " bei JeViVo"; i.loading = "lazy";
     const tx = document.createElement("div"); tx.className = "tx";
     const h = document.createElement("h3"); h.textContent = t;
     const pp = document.createElement("p"); pp.textContent = d;
