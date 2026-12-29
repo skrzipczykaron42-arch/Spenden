@@ -155,6 +155,34 @@
 @media (max-width:900px){.donate .in{grid-template-columns:1fr}}
 @media (max-width:420px){.qr{flex-direction:column;align-items:flex-start}}
 
+/* ---------- Spendenformular ---------- */
+.reg .in{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(30px,6vw,80px);align-items:start}
+.reg form,.reg .done{background:var(--card);padding:clamp(22px,3.4vw,40px);box-shadow:0 14px 34px rgba(60,40,15,.16)}
+.reg form{display:grid;grid-template-columns:repeat(6,1fr);gap:18px 16px}
+.reg .f{display:block;grid-column:span 3;font-weight:800;font-size:15px}
+.reg .w{grid-column:1/-1}.reg .s2{grid-column:span 2}.reg .s4{grid-column:span 4}
+.reg .f small{font-weight:600;color:var(--soft)}
+.reg .f input,.reg .f select,.reg .f textarea{display:block;width:100%;margin-top:5px;font:600 17px/1.4 var(--sans);color:var(--ink);background:#fff;border:2px solid #a58d66;border-radius:10px;padding:10px 12px;min-height:48px}
+.reg .f textarea{min-height:84px;resize:vertical}
+.reg form.checked :user-invalid,.reg form.checked :invalid:not(fieldset){border-color:var(--red);outline-color:var(--red)}
+.reg fieldset{display:contents}
+.reg fieldset[hidden]{display:none!important}
+.reg .c{grid-column:1/-1;display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:16px;line-height:1.5;cursor:pointer}
+.reg .c input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--green-2)}
+.reg .hp{position:absolute;left:-9999px}
+.reg .err{grid-column:1/-1;margin:0;font-weight:800;color:var(--red)}
+.reg .err:empty{display:none}
+.reg details{margin-top:22px;font-size:15px;color:var(--soft)}
+.reg summary{cursor:pointer;font-weight:800;color:var(--ink)}
+.reg details p{margin:10px 0 0}
+.reg .btn:disabled{opacity:.6;cursor:wait}
+.reg .done h3{font-size:44px;color:var(--green-2);margin-bottom:10px}
+.reg .done .r{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:12px 0;border-bottom:2px dashed var(--line)}
+.reg .done small{grid-column:1/-1;font-weight:800;color:var(--soft)}
+.reg .done strong{overflow-wrap:anywhere}
+@media (max-width:860px){.reg .in{grid-template-columns:1fr}}
+@media (max-width:520px){.reg .f,.reg .s2,.reg .s4{grid-column:1/-1}}
+
 /* ---------- Bescheinigung ---------- */
 .cert .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);align-items:center}
 .law{border-left:4px solid var(--ochre);padding:4px 0 4px 18px;font-size:15px;color:var(--soft);margin-top:20px}
@@ -426,7 +454,7 @@
         <li><div><b>Überweisung starten</b><span>QR-Code mit der Banking-App scannen oder die Daten kopieren.</span></div></li>
         <li><div><b>Verwendungszweck ergänzen</b><span>„Spende Freiwilligendienst“ plus deine Anschrift: Name, Straße, PLZ, Ort.</span></div></li>
         <li><div><b>Bescheinigung bekommen</b><span>Kommt in der Regel im Januar oder Februar des Folgejahres per Post.</span></div></li>
-        <li><div><b>Gib mir Bescheid</b><span>Dann kann ich mich persönlich bei dir bedanken.</span></div></li>
+        <li><div><b>Gib mir Bescheid</b><span id="step4">Dann kann ich mich persönlich bei dir bedanken.</span></div></li>
       </ol>
     </div>
     <div class="bank">
@@ -438,6 +466,54 @@
       <div class="qr">
         <img src="girocode.svg" alt="QR-Code für die Überweisung (GiroCode)" width="136" height="136">
         <span>Mit der Banking-App scannen. Betrag und Anschrift ergänzt du selbst.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SPENDENFORMULAR (nur sichtbar, wenn in daten.js eine URL steht) ================= -->
+<section class="band reg" id="eintragen" hidden>
+  <div class="in">
+    <div>
+      <p class="kicker">Spende eintragen</p>
+      <h2>Trag dich <span class="hl">kurz ein</span></h2>
+      <p class="lede" style="margin-top:20px">So kann deine Spende leichter zugeordnet werden, und die Angaben für deine Spendenbescheinigung sind vollständig.</p>
+      <p class="lede">Das Formular ersetzt die Überweisung nicht. Die Daten dafür bekommst du nach dem Absenden noch einmal fertig zum Kopieren.</p>
+      <details>
+        <summary>Was passiert mit meinen Daten?</summary>
+        <p>Verantwortlich bin ich, Aron. Du erreichst mich über die <a href="#kontakt">Kontaktdaten unten</a>. Ich nutze deine Angaben, um den Überblick über die Spenden zu behalten, mich zu bedanken und die Bescheinigung zu ermöglichen. Dafür gebe ich sie an worldwide volunteers (AG Freiwilligendienste) weiter.</p>
+        <p>Gespeichert werden sie in einer privaten Tabelle bei Google, dabei können Daten auch in den USA verarbeitet werden. Grundlage ist deine Einwilligung. Du kannst sie jederzeit widerrufen und Auskunft, Berichtigung oder Löschung verlangen, eine kurze Nachricht genügt. Ich lösche die Daten, sobald sie nicht mehr gebraucht werden, spätestens Ende 2028. Außerdem kannst du dich bei einer Datenschutzbehörde beschweren.</p>
+        <p>Du musst das Formular nicht ausfüllen, um zu spenden.</p>
+      </details>
+    </div>
+    <div>
+      <form id="regForm" novalidate>
+        <label class="f">Vorname<input name="vorname" autocomplete="given-name" maxlength="80" required></label>
+        <label class="f">Nachname<input name="nachname" autocomplete="family-name" maxlength="80" required></label>
+        <label class="f w">E-Mail<input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+        <label class="f">Betrag in €<input name="betrag" inputmode="decimal" autocomplete="off" placeholder="z. B. 50" maxlength="12" required></label>
+        <label class="f">Wie oft?<select name="rhythmus"><option value="einmalig">Einmalig</option><option value="monatlich">Monatlich (Dauerauftrag)</option></select></label>
+        <label class="c"><input type="checkbox" name="bescheinigung" checked><span><b>Ich möchte eine Spendenbescheinigung.</b> Dafür wird deine Anschrift gebraucht.</span></label>
+        <fieldset id="regAdr">
+          <label class="f w">Firma / Organisation <small>(nur wenn sie spendet)</small><input name="firma" autocomplete="organization" maxlength="120"></label>
+          <label class="f w">Straße und Hausnummer<input name="strasse" autocomplete="address-line1" maxlength="120" required></label>
+          <label class="f s2">PLZ<input name="plz" autocomplete="postal-code" maxlength="12" required></label>
+          <label class="f s4">Ort<input name="ort" autocomplete="address-level2" maxlength="80" required></label>
+          <label class="f w">Land<input name="land" autocomplete="country-name" maxlength="60" value="Deutschland"></label>
+        </fieldset>
+        <label class="f w">Nachricht an mich <small>(freiwillig)</small><textarea name="bemerkung" maxlength="500"></textarea></label>
+        <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="c"><input type="checkbox" name="einverstanden" required><span>Ich bin einverstanden, dass Aron meine Angaben speichert und für die Spendenbescheinigung und den Überblick über die Spenden an worldwide volunteers weitergibt.</span></label>
+        <p class="err" id="regErr" role="alert"></p>
+        <button class="btn red w" id="regBtn">Eintragen</button>
+      </form>
+      <div class="done" id="regDone" tabindex="-1" hidden>
+        <h3>Danke, <span id="doneName"></span>!</h3>
+        <p>Dein Eintrag ist gespeichert. Jetzt fehlt nur noch die Überweisung:</p>
+        <div class="r"><small>Empfänger</small><strong>AG Freiwilligendienste</strong><button class="copy" type="button" data-copy="AG Freiwilligendienste">Kopieren</button></div>
+        <div class="r"><small>IBAN</small><strong>DE62 5009 2100 0001 5916 22</strong><button class="copy" type="button" data-copy="DE62500921000001591622">Kopieren</button></div>
+        <div class="r"><small>Betrag</small><strong id="doneSum"></strong><button class="copy" type="button" id="copySum">Kopieren</button></div>
+        <div class="r"><small>Verwendungszweck</small><strong id="doneUse"></strong><button class="copy" type="button" id="copyUse">Kopieren</button></div>
       </div>
     </div>
   </div>
@@ -662,6 +738,64 @@
     sp.textContent = q; pp.textContent = a; s.append(sp); d.append(s, pp); if (!i) d.open = true;
     $("faqList").append(d);
   });
+
+  /* --- Spendenformular --- */
+  const F = String((window.FORMULAR || {}).url || "").trim();
+  if (/^https:\/\/script\.google\.com\/.+\/exec$/.test(F)) {
+    const f = $("regForm"), el = f.elements, adr = $("regAdr"), err = $("regErr"), btn = $("regBtn");
+    $("eintragen").hidden = false;
+    const link = document.createElement("a");
+    link.href = "#eintragen"; link.textContent = "Trag dich kurz ins Formular ein"; link.style.color = "#fff";
+    $("step4").textContent = ""; $("step4").append(link, ", dann kann ich mich bei dir bedanken.");
+
+    const adresse = () => { adr.hidden = adr.disabled = !el.bescheinigung.checked; };
+    el.bescheinigung.addEventListener("change", adresse); adresse();
+
+    // "1.250,50", "1250.50" und "50 €" richtig lesen
+    const zahl = s => {
+      s = s.replace(/[€\s]/g, "");
+      if (s.includes(",")) s = s.replace(/\./g, "").replace(",", ".");
+      else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, "");
+      return /^\d+(\.\d{1,2})?$/.test(s) ? Number(s) : NaN;
+    };
+    const pruefBetrag = () => { const v = zahl(el.betrag.value); el.betrag.setCustomValidity(v >= 1 && v <= 100000 ? "" : "Betrag"); };
+    el.betrag.addEventListener("input", pruefBetrag);
+
+    const id = Date.now().toString(36) + Math.random().toString(36).slice(2);
+    f.addEventListener("submit", async ev => {
+      ev.preventDefault();
+      if (btn.disabled) return;
+      pruefBetrag(); err.textContent = ""; f.classList.add("checked");
+      ["vorname", "nachname", "strasse", "plz", "ort"].forEach(k => { el[k].value = el[k].value.trim(); });
+      const bad = [...el].find(x => x.willValidate && !x.validity.valid);
+      if (bad) {
+        err.textContent = bad === el.einverstanden ? "Bitte stimme noch der Speicherung deiner Angaben zu."
+          : bad === el.betrag ? "Bitte gib einen Betrag ab 1 € ein, zum Beispiel 50 oder 25,50."
+          : bad === el.email ? "Bitte prüfe deine E-Mail-Adresse." : "Bitte fülle die rot markierten Felder aus.";
+        bad.focus(); return;
+      }
+      const d = { id, betrag: zahl(el.betrag.value), bescheinigung: el.bescheinigung.checked, einverstanden: el.einverstanden.checked };
+      ["vorname", "nachname", "email", "rhythmus", "firma", "strasse", "plz", "ort", "land", "bemerkung", "website"].forEach(k => {
+        d[k] = !d.bescheinigung && adr.contains(el[k]) ? "" : el[k].value.trim();
+      });
+      btn.disabled = true; btn.textContent = "Wird gespeichert …";
+      try {
+        // Ohne Content-Type-Angabe (text/plain), sonst lehnt Google die Anfrage ab
+        const res = await (await fetch(F, { method: "POST", body: JSON.stringify(d) })).json();
+        if (!res.ok) throw new Error(res.fehler);
+        $("doneName").textContent = d.vorname;
+        const sum = d.betrag.toLocaleString("de-DE", { minimumFractionDigits: 2 });
+        $("doneSum").textContent = sum + " €" + (d.rhythmus === "monatlich" ? " pro Monat" : "");
+        $("copySum").dataset.copy = sum.replace(/\./g, "");
+        const zweck = ["Spende Freiwilligendienst"].concat(d.bescheinigung ? [d.firma || d.vorname + " " + d.nachname, d.strasse, d.plz + " " + d.ort] : []).join(", ").slice(0, 140);
+        $("doneUse").textContent = $("copyUse").dataset.copy = zweck;
+        f.hidden = true; $("regDone").hidden = false; $("regDone").focus();
+      } catch {
+        err.textContent = "Das hat leider nicht geklappt. Versuch es bitte noch einmal oder schreib mir über die Kontaktdaten unten.";
+        btn.disabled = false; btn.textContent = "Eintragen";
+      }
+    });
+  }
 
   /* --- Kopieren --- */
   document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", () => {

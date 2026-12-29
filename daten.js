@@ -33,3 +33,14 @@ window.KONTAKT = {
 window.SEITE = {
   titelfoto: ""
 };
+
+/* =====================================================================
+   SPENDENFORMULAR
+   Leer = das Formular wird auf der Website nicht angezeigt.
+   Hier kommt die Web-App-URL deiner Google-Tabelle rein, sie endet mit /exec.
+   Wie du sie bekommst, steht in spendenliste/ANLEITUNG.md
+   ===================================================================== */
+
+window.FORMULAR = {
+  url: ""
+};
