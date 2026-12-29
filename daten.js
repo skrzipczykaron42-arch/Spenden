@@ -42,5 +42,5 @@ window.SEITE = {
    ===================================================================== */
 
 window.FORMULAR = {
-  url: ""
+  url: "https://script.google.com/macros/s/AKfycbyhE2wIN-U1_vk5SdwSfcGc-9jpIWEXsdVH81nQjIqJ_TUzqgVOuPFVk1fcg43ohslhPg/exec"
 };
